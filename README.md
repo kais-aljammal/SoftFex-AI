@@ -1,4 +1,4 @@
-# SoftFex AI
+# SoftFex AI v0.1.0
 
 **A second look before you ship.**
 
