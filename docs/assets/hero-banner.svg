@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SoftFex AI — Independent Review Island">
+  <rect width="1200" height="420" fill="#0a0a0a"/>
+  <g transform="translate(60,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
+    <line x1="0" y1="-10" x2="22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
+    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
+    <text x="32" y="-6">DESKTOP REVIEW ISLAND  ·  WINDOWS X64  ·  BYOK</text>
+  </g>
+  <g transform="translate(1140,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#f5efe0" text-anchor="end">
+    <line x1="0" y1="-10" x2="-22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
+    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
+    <text x="-32" y="-6">N° MMXXVI / 003</text>
+  </g>
+  <line x1="60" y1="96" x2="60" y2="324" stroke="#d62828" stroke-width="3"/>
+  <g font-family="'Bodoni Moda', 'Playfair Display', Georgia, serif" font-weight="900" fill="#f5efe0">
+    <text x="92" y="205" font-size="112" letter-spacing="-4">SoftFex</text>
+    <text x="92" y="286" font-size="68" letter-spacing="-1" fill="#8e8e93">AI <tspan fill="#d62828">v0.1.0</tspan></text>
+  </g>
+  <!-- Shield / Dual-eye verification emblem -->
+  <g transform="translate(960,196)">
+    <path d="M 0 -92 L 76 -58 L 76 12 C 76 60 36 88 0 100 C -36 88 -76 60 -76 12 L -76 -58 Z" fill="none" stroke="#f5efe0" stroke-width="2.2"/>
+    <path d="M 0 -72 L 56 -46 L 56 8 C 56 44 26 68 0 78 C -26 68 -56 44 -56 8 L -56 -46 Z" fill="#111114" stroke="#2a2a2f" stroke-width="1"/>
+    <path d="M -26 6 L -8 24 L 28 -18" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle r="108" fill="none" stroke="#d62828" stroke-width="1" stroke-dasharray="2 5" opacity="0.75">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="50s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <line x1="92" y1="308" x2="828" y2="308" stroke="#2a2a2f" stroke-width="0.8"/>
+  <text x="828" y="324" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" fill="#8e8e93" letter-spacing="3">— A SECOND LOOK BEFORE YOU SHIP</text>
+  <line x1="60" y1="360" x2="1140" y2="360" stroke="#2a2a2f" stroke-width="0.7"/>
+  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
+    <text x="60" y="382">CODEX WATCHER  /  CLAUDE REVIEW  /  LOCAL PRIVACY</text>
+    <text x="1140" y="382" text-anchor="end" fill="#d62828">SOFTFEX-AI.VERCEL.APP  &gt;</text>
+  </g>
+  <g stroke="#52525a" stroke-width="0.7" fill="none">
+    <g transform="translate(28,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+    <g transform="translate(1172,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+    <g transform="translate(28,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+    <g transform="translate(1172,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+  </g>
+</svg>
