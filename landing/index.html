@@ -42,7 +42,14 @@
             <div class="code-footer"><span class="branch-icon" aria-hidden="true">⑂</span><span>codex/task</span><span id="code-state">Changes ready for review</span></div>
           </div>
         </div>
-        <div class="preview-caption"><span>Interactive preview · example code</span><button id="preview-action" type="button">See the correction <span aria-hidden="true">↗</span></button></div>
+        <div class="preview-caption">
+          <div class="preview-steps" role="tablist" aria-label="Interactive preview steps">
+            <button type="button" class="step-pill active" role="tab" aria-selected="true" data-step="0"><span>1</span> Finding</button>
+            <button type="button" class="step-pill" role="tab" aria-selected="false" data-step="1"><span>2</span> Fix</button>
+            <button type="button" class="step-pill" role="tab" aria-selected="false" data-step="2"><span>3</span> Re-check</button>
+          </div>
+          <button id="preview-action" type="button">See the correction <span aria-hidden="true">↗</span></button>
+        </div>
       </div>
     </section>
 
@@ -53,7 +60,7 @@
     </section>
 
     <section class="setup wrap" id="get-started" aria-label="Beta setup information">
-      <details id="setup-details"><summary><span>Getting started.</span><span class="expand-icon" aria-hidden="true">+</span></summary><div class="setup-content"><ol><li>Extract <strong>all</strong> ZIP contents, then open <strong>SoftFex AI.exe</strong>.</li><li>Configure your Anthropic key through the masked local prompt. Choose your project and enable AI review.</li><li>Use <strong>Review Now</strong>, or connect the Codex CLI for automatic reviews.</li></ol><p>Automatic Codex reviews require Node.js 24+, Python 3.11+ and an authenticated Codex CLI. <a href="https://github.com/kais-aljammal/SoftFex-AI#codex-completion-integration" target="_blank" rel="noopener noreferrer">Connection instructions ↗</a></p><p>Deepgram voice is optional; system voice is available. This unsigned Windows beta may show a security warning. Reviews have limited coverage and can miss issues. macOS is not available in this release.</p></div></details>
+      <details id="setup-details"><summary><span>Getting started.</span><span class="expand-icon" aria-hidden="true">+</span></summary><div class="setup-content"><ol><li>Extract <strong>all</strong> ZIP contents, then open <strong>SoftFex AI.exe</strong>.</li><li>Configure your Anthropic key through the masked local prompt. Choose your project and enable AI review.</li><li>Use <strong>Review Now</strong>, or connect the Codex CLI for automatic reviews.</li></ol><p>Automatic Codex reviews require Node.js 24+, Python 3.11+ and an authenticated Codex CLI. <a href="https://github.com/kais-aljammal/SoftFex-AI#get-started-windows-x64-beta" target="_blank" rel="noopener noreferrer">Setup instructions ↗</a></p><p>Deepgram voice is optional; system voice is available. This unsigned Windows beta may show a security warning. Reviews have limited coverage and can miss issues. macOS is not available in this release.</p></div></details>
     </section>
   </main>
   <footer class="wrap"><span>SoftFex AI</span><p>A second look before you ship.</p><a href="https://github.com/kais-aljammal/SoftFex-AI/releases/tag/v0.1.0-beta.1" target="_blank" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span></a></footer>
