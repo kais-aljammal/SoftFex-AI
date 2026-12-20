@@ -3,63 +3,69 @@
 </p>
 
 <p align="center">
-  <strong>A second look before you ship.</strong><br />
-  A compact Windows desktop island that independently reviews your Codex changes with Claude — inspect real source evidence, copy a correction prompt, and re-verify the fix.
+  <a href="https://softfex-ai.vercel.app"><img alt="Live Website" src="https://img.shields.io/badge/Website-softfex--ai.vercel.app-0A66E6?style=flat&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/kais-aljammal/SoftFex-AI/releases/tag/v0.1.0-beta.1"><img alt="Windows x64 Beta" src="https://img.shields.io/badge/Windows_x64-v0.1.0--beta.1-0F172A?style=flat&logo=windows&logoColor=white" /></a>
+  <img alt="Electron & TypeScript" src="https://img.shields.io/badge/Stack-Electron_%26_TypeScript-334155?style=flat" />
+  <img alt="BYOK Claude" src="https://img.shields.io/badge/Review_Model-BYOK_Claude-B45309?style=flat" />
 </p>
 
 <p align="center">
-  <img alt="Series" src="https://img.shields.io/badge/SERIES-003-d62828?style=for-the-badge&labelColor=111114" />
-  <a href="https://softfex-ai.vercel.app"><img alt="Website" src="https://img.shields.io/badge/SITE-LIVE-0a0a0a?style=for-the-badge&labelColor=111114" /></a>
-  <a href="https://github.com/kais-aljammal/SoftFex-AI/releases/tag/v0.1.0-beta.1"><img alt="Release" src="https://img.shields.io/badge/WINDOWS_BETA-v0.1.0--beta.1-0a0a0a?style=for-the-badge&labelColor=111114" /></a>
-  <img alt="Stack" src="https://img.shields.io/badge/STACK-ELECTRON_·_TS-242429?style=for-the-badge&labelColor=111114" />
-</p>
-
-<p align="center">
-  <a href="https://softfex-ai.vercel.app">Live Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/kais-aljammal/SoftFex-AI/releases/download/v0.1.0-beta.1/SoftFex-AI-0.1.0-windows-x64-with-code.zip">Download Windows x64 ZIP</a> &nbsp;·&nbsp;
+  <strong><a href="https://github.com/kais-aljammal/SoftFex-AI/releases/download/v0.1.0-beta.1/SoftFex-AI-0.1.0-windows-x64-with-code.zip">⬇ Download Windows x64 ZIP</a></strong>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://softfex-ai.vercel.app">Try Live Preview ↗</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/kais-aljammal/SoftFex-AI/releases/tag/v0.1.0-beta.1">Release Notes</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="#get-started-windows-x64-beta">Setup Guide</a>
 </p>
 
 ---
 
-## Preview
+## See It in Action
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://softfex-ai.vercel.app"><img src="docs/assets/softfex-website.png" alt="SoftFex AI desktop landing and finding state" width="100%" /></a><br />
+      <sub><strong>State 1 · Finding</strong> — Independent Claude finding flags the exact line.</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://softfex-ai.vercel.app"><img src="docs/assets/softfex-correction-preview.png" alt="SoftFex AI re-check clear state" width="100%" /></a><br />
+      <sub><strong>State 3 · Re-check</strong> — Confirms the corrected scope cleared cleanly.</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://softfex-ai.vercel.app">
-    <img src="docs/assets/softfex-website.png" alt="SoftFex AI landing page and interactive review island preview" width="92%" />
-  </a>
+  <img src="docs/assets/review-loop.svg" alt="SoftFex AI 3-step review loop: Codex Diff Watcher, Claude Second Look, Fix and Re-check" width="100%" />
 </p>
-
-<p align="center">
-  <img src="docs/assets/softfex-correction-preview.png" alt="SoftFex AI correction preview state" width="92%" />
-</p>
-
-<p align="center"><sub>Interactive website illustration showing the finding → correction → re-review state machine.</sub></p>
 
 ---
 
-## How the Review Loop Works
+## Why a Separate Review Island?
 
-```mermaid
-flowchart LR
-    CDX["1. Codex Builds\nLocal code changes"] --> WTC["2. SoftFex Watcher\nDetects diff & scope"]
-    WTC --> REV["3. Claude Review\nIndependent second look"]
-    REV --> ISL["4. Desktop Island\nSource-cited findings"]
-    ISL --> FIX["5. Correction Prompt\nCopy back to Codex"]
-    FIX --> CDX
-```
-
----
-
-## Key Capabilities
-
-| Feature | Detail |
-| :--- | :--- |
-| **Independent Model Review** | Reviews Codex-authored diffs using Claude (BYOK Anthropic key) so the builder doesn't grade its own homework. |
-| **Always-Quiet Desktop Island** | Compact floating top-edge overlay on Windows x64; expands only when you want to inspect findings or trigger a re-review. |
-| **Source-Grounded Findings** | Each issue cites the exact file and line with a ready-to-paste correction prompt. |
-| **Optional Voice Readout** | Supports Deepgram TTS or native Windows system voice for hands-free completion cues. |
-| **Local-First & Zero Telemetry** | Keys stay in local masked setup prompts. No installer, Node.js, or Python needed just to launch the packaged app. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🔍 Independent Model Review</strong><br /><br />
+      Reviews Codex-authored diffs using Claude (BYOK Anthropic key) so the builder never grades its own homework.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🪟 Quiet Floating Desktop Island</strong><br /><br />
+      Sits unobtrusively at the top edge of Windows x64 and expands only when you want to inspect findings or trigger a re-review.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>📎 Source-Cited Corrections</strong><br /><br />
+      Every finding links to the exact file and line with a ready-to-paste correction prompt you can send straight back to Codex.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🔊 Optional Voice &amp; Zero Telemetry</strong><br /><br />
+      Optional Deepgram TTS or native Windows voice readout. Keys stay inside masked local prompts — zero cloud telemetry.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -71,9 +77,11 @@ flowchart LR
 4. Click **Configure Anthropic key** and enter your API key in the masked local prompt.
 5. **Choose project folder** → **Review settings** → **Enable AI review** → **Review Now**.
 
-> **Note:** This unsigned Windows beta may trigger SmartScreen. Automatic Codex completion hooks require Node.js 24+, Python 3.11+, and an authenticated Codex CLI.
+> [!NOTE]
+> This unsigned Windows beta may trigger SmartScreen. Automatic Codex completion hooks require Node.js 24+, Python 3.11+, and an authenticated Codex CLI. No installer, Node.js, or Python is needed just to launch the packaged app.
 
-### Build From Source
+<details>
+<summary><strong>🛠️ Build From Source &amp; Security Checks</strong></summary>
 
 ```bash
 git clone https://github.com/kais-aljammal/SoftFex-AI.git
@@ -82,16 +90,12 @@ npm install
 npm run build
 ```
 
----
+- **Local-only keys:** Bring your own API key (Anthropic; optional Deepgram for voice).
+- **Pre-push secret guard:** `.githooks/pre-push` + `scripts/check-staged-secrets.mjs` block accidental credential commits.
+- **Smoke test suite:** Covers watcher, reviewer, navigation, security, voice, and workspace recovery via `scripts/smoke-*.mjs`.
 
-## Security & Privacy
-
-- Bring your own API key (Anthropic; optional Deepgram for voice).
-- Secret-check pre-push hook (`.githooks/pre-push` + `scripts/check-staged-secrets.mjs`) prevents accidental credential commits.
-- Comprehensive smoke suite covering watcher, reviewer, navigation, security, voice, and workspace recovery in `scripts/smoke-*.mjs`.
+</details>
 
 ---
 
-<p align="center">
-  <sub>N° MMXXVI / 003 &nbsp;·&nbsp; <a href="https://softfex-ai.vercel.app">SOFTFEX-AI.VERCEL.APP</a> &nbsp;·&nbsp; <a href="https://github.com/kais-aljammal/web-dev-skills">WEB DEV SKILLS</a> &nbsp;·&nbsp; <a href="https://kais.live">KAIS.LIVE &gt;</a></sub>
-</p>
+<sub>Built by <a href="https://github.com/kais-aljammal">Kais Aljammal</a> &nbsp;·&nbsp; <a href="https://softfex-ai.vercel.app">softfex-ai.vercel.app</a></sub>

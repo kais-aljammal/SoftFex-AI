@@ -1,40 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="SoftFex AI — Independent Review Island">
-  <rect width="1200" height="420" fill="#0a0a0a"/>
-  <g transform="translate(60,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
-    <line x1="0" y1="-10" x2="22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
-    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
-    <text x="32" y="-6">DESKTOP REVIEW ISLAND  ·  WINDOWS X64  ·  BYOK</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="SoftFex AI — Desktop Review Island">
+  <defs>
+    <linearGradient id="sf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F3F7FC"/>
+      <stop offset="100%" stop-color="#E7EFF9"/>
+    </linearGradient>
+    <radialGradient id="sf-glow" cx="50%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#0A66E6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0A66E6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sf-island" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#151922"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </linearGradient>
+    <filter id="sf-shadow-lg" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0B192C" flood-opacity="0.24"/>
+    </filter>
+    <filter id="sf-shadow-sm" x="-8%" y="-10%" width="116%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0F2644" flood-opacity="0.09"/>
+    </filter>
+    <pattern id="sf-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="20" fill="url(#sf-bg)" stroke="#D4DFEC" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="url(#sf-dots)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="20" fill="url(#sf-glow)"/>
+
+  <!-- Top subtle bar -->
+  <g transform="translate(56, 36)">
+    <!-- Shield check logo -->
+    <rect x="0" y="0" width="32" height="32" rx="9" fill="#0A66E6"/>
+    <path d="M16 7.5 L23 10.2 V16 C23 20.4 19.9 23.6 16 25 C12.1 23.6 9 20.4 9 16 V10.2 Z" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M13 16.2 L15.2 18.4 L19.4 13.8" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="22" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" fill="#0F172A" letter-spacing="-0.02em">SoftFex <tspan fill="#64748B" font-weight="500">AI</tspan></text>
+    <!-- Pill badge right -->
+    <rect x="896" y="3" width="192" height="26" rx="13" fill="#EBF3FF" stroke="#BFDBFE" stroke-width="1"/>
+    <circle cx="912" cy="16" r="4" fill="#0A66E6"/>
+    <text x="924" y="20" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#0A52B8">Windows x64 Beta · BYOK</text>
   </g>
-  <g transform="translate(1140,52)" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#f5efe0" text-anchor="end">
-    <line x1="0" y1="-10" x2="-22" y2="-10" stroke="#f5efe0" stroke-width="0.7"/>
-    <line x1="0" y1="-10" x2="0" y2="12" stroke="#f5efe0" stroke-width="0.7"/>
-    <text x="-32" y="-6">N° MMXXVI / 003</text>
+
+  <!-- Left copy block -->
+  <g transform="translate(56, 122)">
+    <text x="0" y="0" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="600" fill="#0A66E6" letter-spacing="0.06em">INDEPENDENT SECOND OPINION</text>
+    <text x="0" y="54" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="#0B1220" letter-spacing="-0.035em">Let AI build.</text>
+    <text x="0" y="108" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="#0B1220" letter-spacing="-0.035em">Keep a <tspan fill="#0A66E6">second look.</tspan></text>
+    <text x="0" y="150" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" font-weight="500" fill="#475569">Compact Windows desktop island that reviews Codex</text>
+    <text x="0" y="174" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" font-weight="500" fill="#475569">diffs with Claude — source-cited, local-first, zero noise.</text>
+
+    <!-- 3-step segmented pills -->
+    <g transform="translate(0, 212)">
+      <rect x="0" y="0" width="112" height="36" rx="18" fill="#0A66E6"/>
+      <text x="56" y="22.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">1. Finding</text>
+
+      <rect x="122" y="0" width="90" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="167" y="22.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#334155">2. Fix</text>
+
+      <rect x="222" y="0" width="114" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="279" y="22.5" text-anchor="middle" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#334155">3. Re-check</text>
+    </g>
   </g>
-  <line x1="60" y1="96" x2="60" y2="324" stroke="#d62828" stroke-width="3"/>
-  <g font-family="'Bodoni Moda', 'Playfair Display', Georgia, serif" font-weight="900" fill="#f5efe0">
-    <text x="92" y="205" font-size="112" letter-spacing="-4">SoftFex</text>
-    <text x="92" y="286" font-size="68" letter-spacing="-1" fill="#8e8e93">AI <tspan fill="#d62828">v0.1.0</tspan></text>
-  </g>
-  <!-- Shield / Dual-eye verification emblem -->
-  <g transform="translate(960,196)">
-    <path d="M 0 -92 L 76 -58 L 76 12 C 76 60 36 88 0 100 C -36 88 -76 60 -76 12 L -76 -58 Z" fill="none" stroke="#f5efe0" stroke-width="2.2"/>
-    <path d="M 0 -72 L 56 -46 L 56 8 C 56 44 26 68 0 78 C -26 68 -56 44 -56 8 L -56 -46 Z" fill="#111114" stroke="#2a2a2f" stroke-width="1"/>
-    <path d="M -26 6 L -8 24 L 28 -18" fill="none" stroke="#d62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle r="108" fill="none" stroke="#d62828" stroke-width="1" stroke-dasharray="2 5" opacity="0.75">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="50s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-  <line x1="92" y1="308" x2="828" y2="308" stroke="#2a2a2f" stroke-width="0.8"/>
-  <text x="828" y="324" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9" fill="#8e8e93" letter-spacing="3">— A SECOND LOOK BEFORE YOU SHIP</text>
-  <line x1="60" y1="360" x2="1140" y2="360" stroke="#2a2a2f" stroke-width="0.7"/>
-  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" letter-spacing="3" fill="#8e8e93">
-    <text x="60" y="382">CODEX WATCHER  /  CLAUDE REVIEW  /  LOCAL PRIVACY</text>
-    <text x="1140" y="382" text-anchor="end" fill="#d62828">SOFTFEX-AI.VERCEL.APP  &gt;</text>
-  </g>
-  <g stroke="#52525a" stroke-width="0.7" fill="none">
-    <g transform="translate(28,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(1172,28)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(28,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
-    <g transform="translate(1172,392)"><circle r="6"/><line x1="-10" y1="0" x2="10" y2="0"/><line x1="0" y1="-10" x2="0" y2="10"/></g>
+
+  <!-- Right showcase: Code Window + Floating Obsidian Island -->
+  <g transform="translate(596, 100)">
+    <!-- Soft backdrop tray -->
+    <rect x="-12" y="-22" width="568" height="334" rx="22" fill="#E8F0FA" stroke="#D1DFEE" stroke-width="1"/>
+
+    <!-- Light code editor window (sits cleanly below island) -->
+    <g filter="url(#sf-shadow-sm)">
+      <rect x="10" y="150" width="524" height="148" rx="14" fill="#FFFFFF" stroke="#DCE4EE" stroke-width="1"/>
+      <!-- Toolbar -->
+      <rect x="10" y="150" width="524" height="36" rx="14" fill="#F8FAFC"/>
+      <rect x="10" y="172" width="524" height="14" fill="#F8FAFC"/>
+      <line x1="10" y1="186" x2="534" y2="186" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="30" cy="168" r="4.5" fill="#E2E8F0"/>
+      <circle cx="44" cy="168" r="4.5" fill="#E2E8F0"/>
+      <circle cx="58" cy="168" r="4.5" fill="#E2E8F0"/>
+      <text x="76" y="172" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#475569">numbers.ts</text>
+      <text x="518" y="172" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11" fill="#94A3B8">TypeScript</text>
+
+      <!-- Code lines -->
+      <text x="28" y="211" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#94A3B8">1</text>
+      <text x="50" y="211" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12.5" fill="#1E293B"><tspan fill="#0A66E6" font-weight="600">function</tspan> average(values: number[]) &#123;</text>
+
+      <text x="28" y="233" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#94A3B8">2</text>
+      <text x="66" y="233" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12.5" fill="#1E293B"><tspan fill="#0A66E6" font-weight="600">const</tspan> total = sum(values);</text>
+
+      <!-- Highlighted finding line -->
+      <rect x="11" y="241" width="522" height="22" fill="#FEF3C7"/>
+      <rect x="11" y="241" width="3" height="22" fill="#F59E0B"/>
+      <text x="28" y="256" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#92400E" font-weight="600">3</text>
+      <text x="66" y="256" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12.5" fill="#78350F"><tspan font-weight="700">return</tspan> total / (values.length - 1);</text>
+
+      <text x="28" y="279" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#94A3B8">4</text>
+      <text x="50" y="279" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="12.5" fill="#1E293B">&#125;</text>
+    </g>
+
+    <!-- Floating Obsidian Desktop Island -->
+    <g filter="url(#sf-shadow-lg)" transform="translate(0, -10)">
+      <rect x="52" y="2" width="440" height="142" rx="26" fill="url(#sf-island)" stroke="#2A303E" stroke-width="1.2"/>
+      <!-- Top bar -->
+      <circle cx="80" cy="30" r="9" fill="#0A66E6"/>
+      <path d="M80 24.5 L84 26.2 V29.7 C84 32.3 82.2 34.1 80 35 C77.8 34.1 76 32.3 76 29.7 V26.2 Z" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+      <text x="98" y="34.5" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">SoftFex</text>
+      <circle cx="366" cy="30" r="3.5" fill="#F59E0B"/>
+      <text x="376" y="34" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#FBBF24">Potential issue</text>
+
+      <!-- Body -->
+      <text x="74" y="61" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#94A3B8">Correctness · example finding</text>
+      <text x="74" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF" letter-spacing="-0.02em">Your average is a little off.</text>
+      <text x="74" y="109" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#CBD5E1">Dividing by one fewer item returns the wrong result.</text>
+      <text x="74" y="129" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11" font-weight="600" fill="#60A5FA">src/numbers.ts:3</text>
+
+      <!-- Mini status pill bottom-right -->
+      <rect x="358" y="114" width="112" height="20" rx="10" fill="#1E293B"/>
+      <circle cx="371" cy="124" r="3" fill="#10B981"/>
+      <text x="380" y="127.5" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#6EE7B7">Ready to copy</text>
+    </g>
   </g>
 </svg>

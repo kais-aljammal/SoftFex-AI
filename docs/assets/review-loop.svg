@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="SoftFex AI three-step review loop">
+  <defs>
+    <linearGradient id="rl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <marker id="rl-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="18" fill="url(#rl-bg)" stroke="#DCE4EE" stroke-width="1"/>
+
+  <text x="44" y="38" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#0A66E6" letter-spacing="0.08em">HOW THE REVIEW LOOP WORKS</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(44, 58)">
+    <rect x="0" y="0" width="332" height="148" rx="14" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <rect x="20" y="20" width="34" height="34" rx="10" fill="#EBF3FF"/>
+    <text x="37" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="800" fill="#0A66E6">01</text>
+    <text x="66" y="37" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Codex Diff Watcher</text>
+    <text x="66" y="53" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#0A66E6">DETECT SCOPE</text>
+    <text x="20" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">Detects local code edits and captures</text>
+    <text x="20" y="108" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">the exact changed diff scope without</text>
+    <text x="20" y="128" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">interrupting your editor flow.</text>
+  </g>
+
+  <line x1="384" y1="132" x2="424" y2="132" stroke="#64748B" stroke-width="2" marker-end="url(#rl-arrow)"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(434, 58)">
+    <rect x="0" y="0" width="332" height="148" rx="14" fill="#FFFFFF" stroke="#FDE68A" stroke-width="1.5"/>
+    <rect x="20" y="20" width="34" height="34" rx="10" fill="#FEF3C7"/>
+    <text x="37" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="800" fill="#B45309">02</text>
+    <text x="66" y="37" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Claude Second Look</text>
+    <text x="66" y="53" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#B45309">INDEPENDENT AUDIT</text>
+    <text x="20" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">Reviews the diff with your BYOK key</text>
+    <text x="20" y="108" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">so the builder never grades its own</text>
+    <text x="20" y="128" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">homework. Returns file + line citations.</text>
+  </g>
+
+  <line x1="774" y1="132" x2="814" y2="132" stroke="#64748B" stroke-width="2" marker-end="url(#rl-arrow)"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(824, 58)">
+    <rect x="0" y="0" width="332" height="148" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
+    <rect x="20" y="20" width="34" height="34" rx="10" fill="#ECFDF5"/>
+    <text x="37" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="800" fill="#047857">03</text>
+    <text x="66" y="37" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="800" fill="#0F172A">Fix &amp; Re-Check</text>
+    <text x="66" y="53" font-family="'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace" font-size="10.5" fill="#047857">VERIFIED CLEAR</text>
+    <text x="20" y="88" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">Copy the targeted correction prompt</text>
+    <text x="20" y="108" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">back to Codex, then re-run the island</text>
+    <text x="20" y="128" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#475569">until the finding clears green.</text>
+  </g>
+</svg>
